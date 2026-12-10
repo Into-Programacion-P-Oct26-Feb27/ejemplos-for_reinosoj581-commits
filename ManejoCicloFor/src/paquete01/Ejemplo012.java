@@ -16,19 +16,28 @@ public class Ejemplo012 {
      */
     public static void main(String[] args) {
         
-        System.out.println("Ciclo con incremente de contador de 5 en 5");            
-      
+        String cadenaFinal = "";
+        int suma = 0;
+
+        cadenaFinal = String.format("%sCiclo con incremento de contador "
+                + "de 5 en 5\n", cadenaFinal);
+
         for (int i = 0; i < 10; i += 5) {
-            System.out.printf("%d\n", i);
+            cadenaFinal = String.format("%s%d\n", cadenaFinal, i);
+            suma = suma + i;
         }
-        
-        System.out.println("Ciclo con incremente de contador de 3 en 3");            
-        
+
+        cadenaFinal = String.format("%sCiclo con decremento de contador "
+                + "de 3 en 3\n", cadenaFinal);
+
         for (int i = 0; i < 10; i += 3) {
-            System.out.printf("%d\n", i);
+            cadenaFinal = String.format("%s%d\n", cadenaFinal, i);
+            suma = suma + i;
         }
-        
-        
+
+        cadenaFinal = String.format("%sLa suma de todos los valores es: %d\n",
+                cadenaFinal, suma);
+
+        System.out.printf("%s", cadenaFinal);
     }
-    
 }
